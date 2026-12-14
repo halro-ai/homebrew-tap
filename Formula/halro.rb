@@ -5,21 +5,21 @@ class Halro < Formula
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/akz142857/Halro/releases/download/v0.20.0/halro-darwin-arm64.tar.gz"
-      sha256 "6c2b75ca0457ae11484de1040f8cb9c88e237f36a4be0dd5aaa9117bd2e4f438"
+      url "https://github.com/akz142857/Halro/releases/download/v0.21.0/halro-darwin-arm64.tar.gz"
+      sha256 "e196d7430eb4ea28ddb31356890011a75b20d7692c0a8ac7eb264e6299cee247"
     else
-      url "https://github.com/akz142857/Halro/releases/download/v0.20.0/halro-darwin-amd64.tar.gz"
-      sha256 "1d62f694a7424e795bac7bb63ac97459e4df1c1657e7d56d6a529df573a7aea3"
+      url "https://github.com/akz142857/Halro/releases/download/v0.21.0/halro-darwin-amd64.tar.gz"
+      sha256 "15d000e4a8f9752bcd70df8c75b6d896151ad3964ab012bad3706cb9b3e3a1b0"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/akz142857/Halro/releases/download/v0.20.0/halro-linux-arm64.tar.gz"
-      sha256 "4d7021664e79210e0d306bb17b5dabb85b1a2593185e43b30f64a9aee07ced35"
+      url "https://github.com/akz142857/Halro/releases/download/v0.21.0/halro-linux-arm64.tar.gz"
+      sha256 "62020f12d0417b04dce7a11367454a0e5bcc1346d572d4c18592eea9d63a5cb7"
     else
-      url "https://github.com/akz142857/Halro/releases/download/v0.20.0/halro-linux-amd64.tar.gz"
-      sha256 "602dfadaaf8838f2d5b63634a684ad060ac55cd4b0c017bd72d36be81893a160"
+      url "https://github.com/akz142857/Halro/releases/download/v0.21.0/halro-linux-amd64.tar.gz"
+      sha256 "16782332adf36a0ee072fe8a52f5ff35afcc53f047882d970d5d6b2f5f9f4331"
     end
   end
 
